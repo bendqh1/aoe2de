@@ -61,7 +61,7 @@ The main takeaway should be the base of upgrading that such a build is.
 1. SSD-NVMe of at least 10,000 MB/s reading speed and 10,000 MB/s writing speed.
 1. CPU similar to those below (with added fanless or fanless-liquid cooling system if applicable).
 1. Fanless liquid-cooled chassis outperforming any chassis fan requirement by virtually any manufacturer.
-1. RAM 32GB DDR5 BUS-5800  per slot or stronger, as many slots as possible for the motherboard.
+1. RAM 32GB DDR5 (dual channel or better)
 
 ```
 AMD Ryzen 9 9950X3D2
@@ -70,6 +70,8 @@ AMD Ryzen 9 9950X3D2
     200 W TDP
     270 W maximum power
 ```
+
+The above dual channel RAM would allow here BUS-5600 out of box, which is fast enough.
 
 Decent ISP strong internet connection (unlimited by at least 25 Mbps) would help reduce the chance for any glitches, especially in massive multiplayer games.
 
