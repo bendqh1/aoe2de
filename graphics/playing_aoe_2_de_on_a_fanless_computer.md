@@ -54,7 +54,7 @@ If and only if you can't get a **Palit GeForce RTX 3050 6GB KalmX** or equivalen
 * Fanless PSU (GOLD) of 500 W or stronger
 * Fanless high end motherboard (the best that you can get)
 * RAM 32GB DDR5 BUS-8400 per slot or stronger, as many slots as possible for the motherboard
-* SSD-NVMe of at least 5,500 MB/s reading speed and 5,500 MB/s writing speed
+* SSD-NVMe of at least 5,000 MB/s reading speed and 5,000 MB/s writing speed
 * High end internet connection (unlimited by at least 25 Mbps)
 * CPU similar to those below (with added fanless or fanless-liquid cooling system if applicable)
 
