@@ -5,8 +5,7 @@ Forecasting the 30 years anniversary of the series in 2027 I can say that playin
 * **Condition 1:** Ultra settings
 * **Condition 2:** vSYNC is set to On
 * **Condition 3:** Enhanced Graphics Pack (EGP)
-* **Condition 4:** Minimum of 60 Frames Per Second (FPS) and not 1 FPS less.
-* **Condition 5:** 60-120 FPS at least.
+* **Condition 4:** Minimum of 60-120 Frames Per Second (FPS) and not 1 FPS less.
 
 When all conditions are met I call it **Luxurious** game play of AOE2:DE.<br>
 Anyway Luxurious game play of AOE2:DE is going to be very demanding for sure on heavy scenarios of around **2,500** units on a given map at once.
