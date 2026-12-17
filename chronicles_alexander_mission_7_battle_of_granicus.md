@@ -50,8 +50,8 @@ This solution is expensive and while it may bring a broad improvement, it won't 
 
 #### Unlock BIOS Boost AND RAM Speed
 
-Enable Core Performance Boost (CPO) [at Advanced > AMD CBS] ---AND--- EXPO / AEMP [at Ai Tweaker].
-CPO boosts past the CPU clocked that is currently locked at 3.70 GHz base clock --- up to 5.0 GHz.
+Enable Core Performance Boost (CPO) [at Advanced > AMD CBS] ---AND--- EXPO / AEMP [at Ai Tweaker].<br>
+CPO boosts past the CPU clocked that is currently locked at 3.70 GHz base clock --- up to 5.0 GHz.<br>
 EXPO boosts the above RAM bandwith of 4800 MT/s --- up to 6000 MT/s.
 
 #### Compensate CPU lagging with GPU power (frame generation)
