@@ -46,9 +46,9 @@ Other cards that may run Ultra and vSYNC, but probably without EGP, generally sp
 GT 1030 2GB GDDR5 FANLESS is very common worldwide nowadays but to run AOE2:DE with highest graphics possible it may require a crazy build of say:
 
 * Fanless PSU (GOLD) of 500 W or stronger
-* Fanless high end motherboard possible
-* At least two sticks of RAM 16GB DDR5 BUS-6000 (each), or stronger (if possible, even four sticks, depending on the motherboard)
-SSD-NVMe of at least 10,000/s reading speed and 10,000/s writing speed
+* Fanless high end motherboard
+* RAM 32GB DDR5 BUS-6000 per slot or stronger, as many slots as possible for the motherboard
+* SSD-NVMe of at least 10,000/s reading speed and 10,000/s writing speed
 * High end PCI-E sound card - may or may not add some performance
 * High end internet connection
 * CPU similar to those below (with added fanless or liquid cooling system if applicable)
@@ -78,4 +78,5 @@ Please let me know if you think something I wrote here is wrong, or if you want 
 
 ## Notes
 
+* AM5 socket motherboards allow only two RAM slots as of the day I publish this.
 * A fanless desktop may require a large or unusual Chassis; probably liquid cooled.
