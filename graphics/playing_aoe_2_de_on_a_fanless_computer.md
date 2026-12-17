@@ -1,15 +1,21 @@
-The following relates to people who want to avoid cloud computing and solutions like NVIDIA GEFORCE NOW.
+The following relates to people who want to avoid cloud computing solutions like NVIDIA GEFORCE NOW.
 
-Forecasting 2027 I can say that playing AOE2:DE on ultra graphics (condition 1) with vSYNC on (condition 2), Enhanced Graphics Pack (EGP) [condition 3] and and high and stable frame rate such as 120 FPS (condition 4) when supplemented with latest expansions, patches and possibly also mods, even in single player, is typically much more demanding as it was in 2019, when the game was released.<br>
-When all four conditions are met I call it **Luxurious** gameplay of AOE2:DE.
+Forecasting the 30 years anniversary of the series in 2027 I can say that playing AOE2:DE when all following conditions are met highest graphics when supplemented with latest expansions, patches and possibly also mods, even in single player, is typically much more demanding as it was in 2019, when the game was released.
 
-Anyway Luxurious gameplay of AOE2:DE is going to be very demanding for sure on heavy scenarios of around **2,500** units on a given map at once.
+Condition 1: Ultra settings
+Condition 2: vSYNC is set to On
+Condition 3: Enhanced Graphics Pack (EGP)
+Condition 4: Minimum of 60 Frames Per Second (FPS) and not 1 FPS less.
+Condition 5: 60-120 FPS at least.
+
+When all conditions are met I call it **Luxurious** game play of AOE2:DE.<br>
+Anyway Luxurious game play of AOE2:DE is going to be very demanding for sure on heavy scenarios of around **2,500** units on a given map at once.
 
 ---
 
 ## Luxurious fanless gameplay of AOE:DE on fanless computers
 
-Luxurious gameplay of AOE2:DE on fanless laptop is extremely hard, if at all possible.
+Luxurious gam eplay of AOE2:DE on fanless laptop is extremely hard, if at all possible.
 
 ## Fanless mini PCs
 
@@ -33,7 +39,7 @@ But, this Palit card is currently available only second hand and I personally ha
 
 Other cards that may allow Ultra and vSYNC, but probably without EGP, generally speaking (by their strength possibly):
 
-1. GT 1030 2GB GDDR5 FANLESS (recommended)
+1. GT 1030 2GB GDDR5 FANLESS
 1. Palit GeForce GTX 1650 KalmX
 1. maxsun AMD R5 230 2GB GDDR3 FANLESS
 1. maxsun GeForce GT 730 4GB FANLESS
@@ -43,29 +49,16 @@ Other cards that may allow Ultra and vSYNC, but probably without EGP, generally 
 
 ## GT 1030 GDDR5 FANLESS
 
-If and only if you can't get a Palit GeForce RTX 3050 6GB KalmX or equivalent and you have enough spare money, you may want to consider investing in the "compensational" build below.
+If and only if you can't get a **Palit GeForce RTX 3050 6GB KalmX** or equivalent but you have enough spare money, you may want to consider investing in the "compensational" build below, or similar.
 
-GT 1030 2GB GDDR5 FANLESS is very common worldwide nowadays but to run AOE2:DE with highest graphics possible it may require a crazy build that would compensate for the very slight insufficiency (75/100%) of this GPU:
+**GT 1030 2GB GDDR5 FANLESS** is very common worldwide nowadays but to run AOE2:DE with highest graphics possible it may require a crazy build that would compensate for the very slight insufficiency (70/100%) of this GPU:
 
 * Fanless PSU (GOLD) of 500 W or stronger
-* Fanless high end motherboard
-* RAM 32GB DDR5 BUS-6000 or BUS-8400 per slot or stronger, as many slots as possible for the motherboard
+* Fanless high end motherboard (the best that you can get)
+* RAM 32GB DDR5 BUS-8400 per slot or stronger, as many slots as possible for the motherboard
 * SSD-NVMe of at least 10,000/s reading speed and 10,000/s writing speed
-* High end PCI-E sound card - may or may not add some performance
-* High end internet connection
-* CPU similar to those below (with added fanless or liquid cooling system if applicable)
-
-```
-AMD Ryzen 9 9950X3D2
-    16 cores / 32 threads
-    Zen 5 architecture
-    Up to 5.6 GHz
-    192 MB L3 cache
-    200W TDP
-    AM5 socket
-```
-
-Or:
+* High end internet connection (unlimited by at least 25 Mbps)
+* CPU similar to those below (with added fanless or fanless-liquid cooling system if applicable)
 
 ```
 Intel Core Ultra 7 270K Plus
@@ -80,6 +73,5 @@ Please let me know if you think something I wrote here is wrong, or if you want 
 
 ## Notes
 
-* AM5 socket motherboards allow only two RAM slots as of the day I publish this.
 * A fanless desktop **may** require a large or unusual Chassis, but with or without such a chassis, liquid-cooling may be required.
 * Forecasting 2030-2035 we might start to find generic SoC (System on a Chip) for low pries (up to 1,000 USD) that could base a fanless computer running AOE2:DE in the most detailed graphics for insane performance.
