@@ -1,4 +1,4 @@
-Forecasting 2027 I can say that playing AOE2:DE on ultra graphics (condition 1) with vSYNC on (condition 2) and Enhanced Graphics Pack (EGP) [condition 3] supplemented with latest expansions, patches and possibly also mods, even in single player, is typically much more demanding as it was in 2019, when the game only went out.
+Forecasting 2027 I can say that playing AOE2:DE on ultra graphics (condition 1) with vSYNC on (condition 2), Enhanced Graphics Pack (EGP) [condition 3] and and high and stable frame rate such as 120 FPS (condition 4) when supplemented with latest expansions, patches and possibly also mods, even in single player, is typically much more demanding as it was in 2019, when the game only went out, and is anyway very demanding on heavy scenarios of around **2,500** units on a given map at once.
 
 The game has become so demanding that doing this through a desktop or a laptop is extremely hard, if at all possible and the game is mostly expected to grow graphicwise.
 
