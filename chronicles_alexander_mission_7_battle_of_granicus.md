@@ -137,13 +137,13 @@ Explanations for the disappearance of lagging:
 
 ## Ruled out
 
-EXPO
-Adaptive reduction of Persian troop numbers: no evidence.
+* EXPO
+* Adaptive reduction of Persian troop numbers: no evidence.
 
-Leading hypothesis: The original lagging resulted from first-run initialization or caching, potentially involving:
+## Leading hypothesis
 
-Shader/pipeline caching (by the game).
-Asset/resource loading (by the game).
-The addition of scenario-specific internal data structures, such as navigation grids, spatial indexes and unit references.
+The original lagging resulted from first-run initialization or caching, potentially involving:
 
-8. Evidence limitation: Game engines commonly perform initialization and caching, but no external evidence was presented (if at all can be presented) that any took place, although at least one took place in practice as the ecosystem remains the same.
+* Shader/pipeline caching (by the game).
+* Asset/resource loading (by the game).
+* The addition of scenario-specific internal data structures, such as navigation grids, spatial indexes and unit references.
