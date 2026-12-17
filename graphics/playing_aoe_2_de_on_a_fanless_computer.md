@@ -33,7 +33,7 @@ But, this Palit card is currently available only second hand and I personally ha
 
 Other cards that may run Ultra and vSYNC, but probably without EGP, generally speaking (by their strength possibly):
 
-1. GT 1030 2GB GDDR5 FANLESS
+1. GT 1030 2GB GDDR5 FANLESS (recommended)
 1. Palit GeForce GTX 1650 KalmX
 1. maxsun AMD R5 230 2GB GDDR3 FANLESS
 1. maxsun GeForce GT 730 4GB FANLESS
@@ -43,11 +43,11 @@ Other cards that may run Ultra and vSYNC, but probably without EGP, generally sp
 
 ## GT 1030 GDDR5 FANLESS
 
-GT 1030 2GB GDDR5 FANLESS is very common worldwide nowadays but to run AOE2:DE with highest graphics possible it may require a crazy build of say:
+GT 1030 2GB GDDR5 FANLESS is very common worldwide nowadays but to run AOE2:DE with highest graphics possible it may require a crazy build that would compensate for the very slight insufficiency (75/100%) of this GPU:
 
 * Fanless PSU (GOLD) of 500 W or stronger
 * Fanless high end motherboard
-* RAM 32GB DDR5 BUS-6000 per slot or stronger, as many slots as possible for the motherboard
+* RAM 32GB DDR5 BUS-6000 or BUS-8400 per slot or stronger, as many slots as possible for the motherboard
 * SSD-NVMe of at least 10,000/s reading speed and 10,000/s writing speed
 * High end PCI-E sound card - may or may not add some performance
 * High end internet connection
