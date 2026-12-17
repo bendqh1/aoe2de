@@ -52,4 +52,15 @@ AMD Ryzen 9 9950X3D2
     AM5 socket
 ```
 
+Or:
+
+```
+Intel Core Ultra 7 270K Plus
+    Arrow Lake Refresh
+    24 cores (8P + 16E)
+    24 threads
+    LGA1851 platform
+    Intel's fastest gaming processor generation according to its 2026 product positioning
+```
+
 Please let me know if you think something I wrote here is wrong, or if you want to share with me details of your build.
