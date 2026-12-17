@@ -5,7 +5,7 @@ Forecasting the 30 years anniversary of the series in 2027 I can say that playin
 * **Condition 1:** Ultra settings
 * **Condition 2:** vSYNC is set to On
 * **Condition 3:** Enhanced Graphics Pack (EGP)
-* **Condition 4:** Minimum of 60-120 Frames Per Second (FPS) and not 1 FPS less.
+* **Condition 4:** Minimum of 60 Frames Per Second (FPS) and not one FPS less.
 
 When all conditions are met I call it **Luxurious** game play of AOE2:DE.<br>
 Anyway Luxurious game play of AOE2:DE is going to be very demanding for sure on heavy scenarios of around **2,500** units on a given map at once.
@@ -48,15 +48,18 @@ Other cards that may allow Ultra and vSYNC, but probably without EGP, generally 
 
 ## GT 1030 GDDR5 FANLESS
 
-If and only if you can't get a **Palit GeForce RTX 3050 6GB KalmX** or equivalent but you have enough spare money, you may want to consider investing in the "compensational" build below, or similar.<br>
-**GT 1030 2GB GDDR5 FANLESS** is very common worldwide nowadays but to run AOE2:DE with highest graphics possible it may require a crazy build that would compensate for the very slight insufficiency (roughly about 70/100%) of this GPU:
+If and only if you can't get a **Palit GeForce RTX 3050 6GB KalmX** or equivalent but you have enough spare money, you may want to consider investing in the "compensational" build below, or similar, which would be both super fast in general use for fanless computing enthusiasts as well as a a fine basis for upgrading hardware, in case you find a stronger fanless GPU (tecnology is chaning fast since the AI boom of 2022 and it is hard to predict which new technologies may arrive).
+**GT 1030 2GB GDDR5 FANLESS** is very common worldwide nowadays but to run AOE2:DE with highest graphics possible it may require a crazy build that would compensate for the very slight insufficiency (roughly about 70/100%) of this GPU.<br>
+The main takeaway should be the base of upgrading that such a build allows.
 
-* Fanless PSU (GOLD) of 500 W or stronger
-* Fanless high end motherboard (the best that you can get)
-* RAM 32GB DDR5 BUS-8400 per slot or stronger, as many slots as possible for the motherboard
-* SSD-NVMe of at least 5,000 MB/s reading speed and 5,000 MB/s writing speed
-* High end internet connection (unlimited by at least 25 Mbps)
-* CPU similar to those below (with added fanless or fanless-liquid cooling system if applicable)
+1. Fanless PSU (GOLD) of **500** W or stronger.
+1. Fanless high end motherboard (the best that you can get).
+1. RAM 32GB DDR5 BUS-8400 per slot or stronger, as many slots as possible for the motherboard.
+1. SSD-NVMe of at least 10,000 MB/s reading speed and 10,000 MB/s writing speed.
+1. CPU similar to those below (with added fanless or fanless-liquid cooling system if applicable).
+1. Fanless liquid-cooled chassis outperforming any chassis fan requirement by virtually any manufacturer.
+
+High end internet connection (unlimited by at least 25 Mbps) would help reduce the chance for any glitches, especially in massive multiplayer games.
 
 ```
 Intel Core Ultra 7 270K Plus
@@ -71,5 +74,4 @@ Please let me know if you think something I wrote here is wrong, or if you want 
 
 ## Notes
 
-* Manufacturers of fanless cards may talk of a cooled chassis and it may incline chassis fans, but fanless-liquid cooling should be enough if replacing it (if not outperforming it).
 * Forecasting 2030-2035 we might start to find generic SoC (System on a Chip) for low pries (up to 1,000 USD) that could base a fanless computer running AOE2:DE in the most detailed graphics for insane performance.
