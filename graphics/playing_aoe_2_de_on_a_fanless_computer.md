@@ -1,3 +1,5 @@
+Playing Age of Empires 2 : Definitive Edition with the best graphics smoothly on a fanless computer
+
 The following relates to people who want to avoid cloud computing solutions like NVIDIA GEFORCE NOW.
 
 Forecasting the 30 years anniversary of the series in 2027 I can say that playing AOE2:DE when all following conditions are met highest graphics when supplemented with latest expansions, patches and possibly also mods, even in single player, is typically much more demanding as it was in 2019, when the game was released.
