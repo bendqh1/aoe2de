@@ -1,4 +1,4 @@
-Playing Age of Empires 2 : Definitive Edition with the best graphics smoothly on a fanless computer
+# Playing Age of Empires 2 : Definitive Edition with the best graphics smoothly on a fanless computer
 
 The following relates to people who want to avoid cloud computing solutions like NVIDIA GEFORCE NOW.
 
