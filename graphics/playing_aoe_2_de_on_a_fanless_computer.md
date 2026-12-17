@@ -50,7 +50,7 @@ Other cards that may allow Ultra and vSYNC, but probably without EGP, generally 
 
 ---
 
-## GT 1030 GDDR5 FANLESS
+## GT 1030 GDDR5 FANLESS or stronger
 
 If and only if you can't get a **Palit GeForce RTX 3050 6GB KalmX** or equivalent but you have enough spare money, you may want to consider investing in the "compensational" build below or similar, which is based on a **GT 1030 2GB GDDR5 FANLESS** or stronger.<br>
 This should be both super fast in general use for fanless computing enthusiasts as well as a a fine basis for upgrading hardware, in case you find a stronger fanless GPU (technology is changing fast since the AI boom of 2022 and it is hard to predict which new technologies may arrive).<br>
