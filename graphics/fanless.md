@@ -1,0 +1,55 @@
+Forecasting 2027 I can say that playing AOE2:DE on ultra graphics (condition 1) with vSYNC on (condition 2) and Enhanced Graphics Pack (EGP) [condition 3] supplemented with latest expansions, patches and possibly also mods, even in single player, is typically much more demanding as it was in 2018, when the game only went out.
+
+The game has become so demanding that doing this through a desktop or a laptop is extremely hard, if at all possible and the game is mostly expected to grow graphicwise.
+
+The only most promising solution, in my opinion, is high end fanless mini PCs, which can be very expensive.
+
+## Fanless laptop
+
+According to my understanding, even the most high end laptops of this era cannot handle the game with all conditions met.
+
+## Fanless Desktop
+
+As of 17/12/2026 fanless GPUs for desktop computers, that can run AOE2:DE on ultra with vSYNC and Enhanced Graphics Pack (EGP), if one ever existed, are becoming rare to not available.
+
+Only one card might be able to do it:
+
+* Palit GeForce RTX 3050 6GB KalmX
+
+But, this Palit card is currently available only second hand and I personally haven't found anyone who sells it second hand (probably for good reasons).
+
+---
+
+Other cards that may run Ultra and vSYNC, but probably without EGP, generally speaking (by their strength possibly):
+
+1. GT 1030 2GB GDDR5 FANLESS
+1. Palit GeForce GTX 1650 KalmX
+1. maxsun AMD R5 230 2GB GDDR3 FANLESS
+1. maxsun GeForce GT 730 4GB FANLESS
+1. ZOTAC GeForce GT 730 Zone Edition 4GB DDR3 PCI FANLESS
+
+---
+
+## GT 1030 GDDR5 FANLESS
+
+GT 1030 2GB GDDR5 FANLESS is very common worldwide nowadays but to run AOE2:DE with highest graphics possible it may require a crazy build of say:
+
+* PSU (GOLD) of 1,000W or stronger
+* Most high end motherboard possible
+* Four times (quadric) RAM 16GB DDR5 BUS-6000 (each), or stronger
+SSD-NVMe of at least 10,000/s reading speed and 10,000/s writing speed
+* High end PCI-E sound card : May or may not add some performance
+* High end internet connection
+* CPU as follows:
+
+```
+AMD Ryzen 9 9950X3D2
+    16 cores / 32 threads
+    Zen 5 architecture
+    Up to 5.6 GHz
+    192 MB L3 cache
+    200W TDP
+    AM5 socket
+```
+
+Please let me know if you think something I wrote here is wrong, or if you want to share with me details of your build.
