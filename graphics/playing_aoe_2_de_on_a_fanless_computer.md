@@ -48,14 +48,13 @@ Other cards that may allow Ultra and vSYNC, but probably without EGP, generally 
 
 ## GT 1030 GDDR5 FANLESS
 
-If and only if you can't get a **Palit GeForce RTX 3050 6GB KalmX** or equivalent but you have enough spare money, you may want to consider investing in the "compensational" build below, or similar.
-
-**GT 1030 2GB GDDR5 FANLESS** is very common worldwide nowadays but to run AOE2:DE with highest graphics possible it may require a crazy build that would compensate for the very slight insufficiency (70/100%) of this GPU:
+If and only if you can't get a **Palit GeForce RTX 3050 6GB KalmX** or equivalent but you have enough spare money, you may want to consider investing in the "compensational" build below, or similar.<br>
+**GT 1030 2GB GDDR5 FANLESS** is very common worldwide nowadays but to run AOE2:DE with highest graphics possible it may require a crazy build that would compensate for the very slight insufficiency (roughly about 70/100%) of this GPU:
 
 * Fanless PSU (GOLD) of 500 W or stronger
 * Fanless high end motherboard (the best that you can get)
 * RAM 32GB DDR5 BUS-8400 per slot or stronger, as many slots as possible for the motherboard
-* SSD-NVMe of at least 10,000/s reading speed and 10,000/s writing speed
+* SSD-NVMe of at least 7,500 b/s reading speed and 7,500 b/s writing speed
 * High end internet connection (unlimited by at least 25 Mbps)
 * CPU similar to those below (with added fanless or fanless-liquid cooling system if applicable)
 
@@ -72,5 +71,5 @@ Please let me know if you think something I wrote here is wrong, or if you want 
 
 ## Notes
 
-* A fanless desktop **may** require a large or unusual Chassis, but with or without such a chassis, liquid-cooling may be required.
+* Manufacturers of fanless cards may talk of a cooled chassis and it may incline chassis fans, but fanless-liquid cooling should be enough if replacing it (if not outperforming it).
 * Forecasting 2030-2035 we might start to find generic SoC (System on a Chip) for low pries (up to 1,000 USD) that could base a fanless computer running AOE2:DE in the most detailed graphics for insane performance.
