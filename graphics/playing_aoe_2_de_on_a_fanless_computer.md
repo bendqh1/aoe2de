@@ -2,7 +2,11 @@ Forecasting 2027 I can say that playing AOE2:DE on ultra graphics (condition 1) 
 
 The game has become so demanding that doing this through a desktop or a laptop is extremely hard, if at all possible and the game is mostly expected to grow graphicwise.
 
-The only most promising solution, in my opinion, is high end fanless mini PCs, which can be very expensive.
+The following relates to people who want to avoid cloud computing and solutions like NVIDIA GEFORCE NOW.
+
+## Fanless mini PCs
+
+The most promising solution for as much as players as possible, in my opinion, is high end fanless mini PCs, which can be very expensive.
 
 ## Fanless laptop
 
