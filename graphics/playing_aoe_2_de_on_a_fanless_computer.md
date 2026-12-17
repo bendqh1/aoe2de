@@ -31,7 +31,7 @@ But, this Palit card is currently available only second hand and I personally ha
 
 ---
 
-Other cards that may run Ultra and vSYNC, but probably without EGP, generally speaking (by their strength possibly):
+Other cards that may allow Ultra and vSYNC, but probably without EGP, generally speaking (by their strength possibly):
 
 1. GT 1030 2GB GDDR5 FANLESS (recommended)
 1. Palit GeForce GTX 1650 KalmX
@@ -42,6 +42,8 @@ Other cards that may run Ultra and vSYNC, but probably without EGP, generally sp
 ---
 
 ## GT 1030 GDDR5 FANLESS
+
+If and only if you can't get a Palit GeForce RTX 3050 6GB KalmX or equivalent and you have enough spare money, you may want to consider investing in the "compensational" build below.
 
 GT 1030 2GB GDDR5 FANLESS is very common worldwide nowadays but to run AOE2:DE with highest graphics possible it may require a crazy build that would compensate for the very slight insufficiency (75/100%) of this GPU:
 
@@ -79,4 +81,5 @@ Please let me know if you think something I wrote here is wrong, or if you want 
 ## Notes
 
 * AM5 socket motherboards allow only two RAM slots as of the day I publish this.
-* A fanless desktop may require a large or unusual Chassis; probably liquid cooled.
+* A fanless desktop **may** require a large or unusual Chassis, but with or without such a chassis, liquid-cooling may be required.
+* Forecasting 2030-2035 we might start to find generic SoC (System on a Chip) for low pries (up to 1,000 USD) that could base a fanless computer running AOE2:DE in the most detailed graphics for insane performance.
