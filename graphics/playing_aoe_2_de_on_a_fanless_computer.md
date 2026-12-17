@@ -2,11 +2,11 @@ The following relates to people who want to avoid cloud computing solutions like
 
 Forecasting the 30 years anniversary of the series in 2027 I can say that playing AOE2:DE when all following conditions are met highest graphics when supplemented with latest expansions, patches and possibly also mods, even in single player, is typically much more demanding as it was in 2019, when the game was released.
 
-Condition 1: Ultra settings
-Condition 2: vSYNC is set to On
-Condition 3: Enhanced Graphics Pack (EGP)
-Condition 4: Minimum of 60 Frames Per Second (FPS) and not 1 FPS less.
-Condition 5: 60-120 FPS at least.
+* **Condition 1:** Ultra settings
+* **Condition 2:** vSYNC is set to On
+* **Condition 3:** Enhanced Graphics Pack (EGP)
+* **Condition 4:** Minimum of 60 Frames Per Second (FPS) and not 1 FPS less.
+* **Condition 5:** 60-120 FPS at least.
 
 When all conditions are met I call it **Luxurious** game play of AOE2:DE.<br>
 Anyway Luxurious game play of AOE2:DE is going to be very demanding for sure on heavy scenarios of around **2,500** units on a given map at once.
