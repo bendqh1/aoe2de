@@ -27,7 +27,7 @@ Only one card might be able to do it:
 
 * Palit GeForce RTX 3050 6GB KalmX
 
-But, this Palit card is currently available only second hand and I personally haven't found anyone who sells it second hand (probably for good reasons).
+But, this Palit card is currently available only second hand and I personally haven't found anyone who sells it second hand (probably for good reasons). It can be nearly impossible to get in some countries.
 
 ---
 
@@ -47,7 +47,7 @@ GT 1030 2GB GDDR5 FANLESS is very common worldwide nowadays but to run AOE2:DE w
 
 * PSU (GOLD) of 1,000W or stronger
 * Most high end motherboard possible
-* Four times (quadric) RAM 16GB DDR5 BUS-6000 (each), or stronger
+* At least two sticks of RAM 16GB DDR5 BUS-6000 (each), or stronger (if possible, even four sticks, depending on the motherboard)
 SSD-NVMe of at least 10,000/s reading speed and 10,000/s writing speed
 * High end PCI-E sound card : May or may not add some performance
 * High end internet connection
