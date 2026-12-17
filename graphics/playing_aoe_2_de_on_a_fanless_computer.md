@@ -1,8 +1,15 @@
-Forecasting 2027 I can say that playing AOE2:DE on ultra graphics (condition 1) with vSYNC on (condition 2), Enhanced Graphics Pack (EGP) [condition 3] and and high and stable frame rate such as 120 FPS (condition 4) when supplemented with latest expansions, patches and possibly also mods, even in single player, is typically much more demanding as it was in 2019, when the game only went out, and is anyway very demanding on heavy scenarios of around **2,500** units on a given map at once.
-
-The game has become so demanding that doing this through a desktop or a laptop is extremely hard, if at all possible and the game is mostly expected to grow graphicwise.
-
 The following relates to people who want to avoid cloud computing and solutions like NVIDIA GEFORCE NOW.
+
+Forecasting 2027 I can say that playing AOE2:DE on ultra graphics (condition 1) with vSYNC on (condition 2), Enhanced Graphics Pack (EGP) [condition 3] and and high and stable frame rate such as 120 FPS (condition 4) when supplemented with latest expansions, patches and possibly also mods, even in single player, is typically much more demanding as it was in 2019, when the game was released.<br>
+When all four conditions are met I call it **Luxurious** gameplay of AOE2:DE.
+
+Anyway Luxurious gameplay of AOE2:DE is going to be very demanding for sure on heavy scenarios of around **2,500** units on a given map at once.
+
+---
+
+## Luxurious fanless gameplay of AOE:DE on fanless computers
+
+Luxurious gameplay of AOE2:DE on fanless laptop is extremely hard, if at all possible.
 
 ## Fanless mini PCs
 
