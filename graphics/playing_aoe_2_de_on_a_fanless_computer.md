@@ -24,7 +24,11 @@ The most promising solution for as much as players as possible, in my opinion, i
 
 According to my understanding, even the most high end laptops of this era cannot handle the game with all conditions met.
 
-## Fanless Desktop
+## Fanless SoC machine (mini PC, laptop, desktop)
+
+Forecasting 2030-2035 we might start to find generic SoC (System on a Chip) for low pries (up to 1,000 USD) that could base a fanless computer running AOE2:DE in the most detailed graphics for insane performance.
+
+## Fanless Desktop (non SoC)
 
 As of 17/12/2026 fanless GPUs for desktop computers, that can run AOE2:DE on ultra with vSYNC and Enhanced Graphics Pack (EGP), if one ever existed, are becoming rare to not available.
 
@@ -54,24 +58,25 @@ The main takeaway should be the base of upgrading that such a build allows.
 
 1. Fanless PSU (GOLD) of **500** W or stronger.
 1. Fanless high end motherboard (the best that you can get).
-1. RAM 32GB DDR5 BUS-8400 per slot or stronger, as many slots as possible for the motherboard.
 1. SSD-NVMe of at least 10,000 MB/s reading speed and 10,000 MB/s writing speed.
 1. CPU similar to those below (with added fanless or fanless-liquid cooling system if applicable).
 1. Fanless liquid-cooled chassis outperforming any chassis fan requirement by virtually any manufacturer.
-
-High end internet connection (unlimited by at least 25 Mbps) would help reduce the chance for any glitches, especially in massive multiplayer games.
+1. RAM 32GB DDR5 BUS-5800  per slot or stronger, as many slots as possible for the motherboard.
 
 ```
-Intel Core Ultra 7 270K Plus
-    Arrow Lake Refresh
-    24 cores (8P + 16E)
-    24 threads
-    LGA1851 platform
-    Intel's fastest gaming processor generation according to its 2026 product positioning
+AMD Ryzen 9 9950X3D2
+    16 cores / 32 threads
+    Up to 5.6 GHz
+    200 W TDP
+    270 W maximum power
 ```
 
-Please let me know if you think something I wrote here is wrong, or if you want to share with me details of your build.
+Decent ISP strong internet connection (unlimited by at least 25 Mbps) would help reduce the chance for any glitches, especially in massive multiplayer games.
+
+Anyway, one doesn't need the build above or similar just to play AOE2:DE with highest graphics seamlessly, it is only for those who want a fanless, super fast, general purpose desktop, to experiment with and to possibly upgrade quickly when it comes to massive AOE2:DE game play. For most players, it would probably make much more sense to invest in other products described above.
+
+
 
 ## Notes
 
-* Forecasting 2030-2035 we might start to find generic SoC (System on a Chip) for low pries (up to 1,000 USD) that could base a fanless computer running AOE2:DE in the most detailed graphics for insane performance.
+* Please let me know if you think something I wrote here is wrong, or if you want to share with me details of your build.
