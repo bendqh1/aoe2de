@@ -25,7 +25,7 @@ As of 17/12/2026 fanless GPUs for desktop computers, that can run AOE2:DE on ult
 
 Only one card might be able to do it:
 
-* Palit GeForce RTX 3050 6GB KalmX
+* **Palit GeForce RTX 3050 6GB KalmX**
 
 But, this Palit card is currently available only second hand and I personally haven't found anyone who sells it second hand (probably for good reasons). It can be nearly impossible to get in some countries.
 
@@ -45,13 +45,13 @@ Other cards that may run Ultra and vSYNC, but probably without EGP, generally sp
 
 GT 1030 2GB GDDR5 FANLESS is very common worldwide nowadays but to run AOE2:DE with highest graphics possible it may require a crazy build of say:
 
-* PSU (GOLD) of 1,000W or stronger
-* Most high end motherboard possible
+* Fanless PSU (GOLD) of 500 W or stronger
+* Fanless high end motherboard possible
 * At least two sticks of RAM 16GB DDR5 BUS-6000 (each), or stronger (if possible, even four sticks, depending on the motherboard)
 SSD-NVMe of at least 10,000/s reading speed and 10,000/s writing speed
-* High end PCI-E sound card : May or may not add some performance
+* High end PCI-E sound card - may or may not add some performance
 * High end internet connection
-* CPU as follows:
+* CPU similar to those below (with added fanless or liquid cooling system if applicable)
 
 ```
 AMD Ryzen 9 9950X3D2
@@ -75,3 +75,7 @@ Intel Core Ultra 7 270K Plus
 ```
 
 Please let me know if you think something I wrote here is wrong, or if you want to share with me details of your build.
+
+## Notes
+
+* A fanless desktop may require a large or unusual Chassis; probably liquid cooled.
