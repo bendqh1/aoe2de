@@ -117,7 +117,7 @@ All three EXPO options have only one value, `DDR5-6000 38-48-48-95-1.35V-1.35V` 
 
 Note: I didn't chose any EXPO option eventually as I went back to find more information, but then, I got to the next, and quite surprising milestone.
 
-## Milestone
+## Milestone 1
 
 On the second-ever launch of Chronicles: Alexander, Mission 7 – The Battle of the Granicus, the game ran completely smoothly, without a single noticeable lag, even during the heat of battle.
 
@@ -147,3 +147,7 @@ The original lagging resulted from first-run initialization or caching, potentia
 * Shader/pipeline caching (by the game).
 * Asset/resource loading (by the game).
 * The addition of scenario-specific internal data structures, such as navigation grids, spatial indexes and unit references.
+
+## Milestone 2
+
+The problem reoccurred.
