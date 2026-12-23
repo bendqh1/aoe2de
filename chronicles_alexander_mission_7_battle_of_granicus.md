@@ -1,4 +1,4 @@
-## The first session of chronicles: Alexander mission 7 (Battle_of Granicus) was very laggy but the session and all other sessions were completely lagless (ran smoothly)
+# The first session of chronicles: Alexander mission 7 (Battle_of Granicus) was very laggy but the session and all other sessions were completely lagless (ran smoothly)
 
 ## Background
 
@@ -151,3 +151,92 @@ The original lagging resulted from first-run initialization or caching, potentia
 ## Milestone 2
 
 The problem reoccurred.
+
+---
+
+# Reapproaching the issue after hardware upgrade
+
+---
+
+## 1. New PC configuration
+
+- **PSU:** Corsair RM1000e Gold 1000 W
+- **Motherboard:** GIGABYTE X870E AORUS ELITE X3D
+- **CPU:** AMD Ryzen 9 9950X3D2
+- **GPU:** ASUS Radeon RX 9060 8 GB
+- **RAM:** APACER NOX DDR5-6000 CL38
+- **Storage:** HIKSEMI FUTURE LITE NVMe PCIe 4.0
+- **OS:** Windows 11 Home
+- **BIOS:** American Megatrends F8, 21/05/2026
+- **AMD chipset drivers:** Updated
+- **AMD Adrenalin:** Updated
+
+## 2. New description of the problem
+
+**Scenario:** Alexander Mission 7 – Battle of Granicus.
+
+The game normally ran between 60 and 120 FPS but frequently dropped to **59 FPS**, particularly during intense battles, accompanied by noticeable stuttering.
+
+An important observation: FPS never dropped to 58 or below. The recurring problem was specifically the transition from 60 to 59 FPS.
+
+## 3. Settings that were never changed in this iteration
+
+The following requirements were maintained throughout troubleshooting:
+
+- Ultra graphics settings.
+- VSync enabled.
+- Enhanced Graphics Pack (EGP) installed and enabled.
+- No hardware replacements or upgrades.
+- No CPU overclocking.
+
+## 4. Failed troubleshooting attempts in this iteration
+
+The following interventions produced no meaningful improvement:
+
+1. Restarting the scenario.
+1. Reloading earlier saves.
+1. Changing Windows CPU priority to Above Normal.
+1. Enabling **Process Lasso** Performance Mode for the game process.
+1. Investigating CPU boost behaviour and considering PBO which was found to be redundant as CPU boosting was maximal by default (about 5,525 MHz at the heat of battle).
+
+Neither CPU priority changes nor Process Lasso Performance Mode improved the situation.
+
+## 5. Successful workaround
+
+**Disable fullscreen optimizations.**
+
+Procedure:
+
+1. Locate `AoE2DE_s.exe` in the Steam installation directory.
+2. Right-click the executable and select Properties.
+3. Open the Compatibility tab.
+4. Enable **Disable fullscreen optimizations**.
+5. Click Apply.
+6. Launch the game normally through Steam.
+
+**Result:** The game now consistently maintains 60 FPS during gameplay, including the previously problematic Granicus battles, without the recurring 59 FPS drops and associated stuttering.
+
+All original graphics requirements remain unchanged.
+
+## 6. Technical interpretation
+
+The most plausible explanation is an interaction between Windows Fullscreen Optimizations and the game's fullscreen frame-presentation mechanism.
+
+Disabling fullscreen optimizations changes how Windows handles fullscreen presentation, potentially resolving frame-pacing or synchronization inconsistencies.
+
+The exact underlying mechanism has not been independently verified.
+
+### Why the 59 FPS observation matters
+
+The fact that the game repeatedly dropped from 60 to 59 FPS, but never to 58 or below, is particularly interesting.
+
+It suggests a very narrow performance or frame-presentation disturbance rather than a sustained rendering-performance collapse.
+
+At a 60 Hz refresh rate:
+
+- 60 FPS corresponds to approximately 16.67 ms per frame.
+- 59 FPS corresponds to approximately 16.95 ms per frame.
+
+A small timing deviation can therefore produce a reported 59 FPS reading.
+
+This does not prove a VSync problem, but it makes frame pacing and presentation synchronization particularly relevant suspects.
